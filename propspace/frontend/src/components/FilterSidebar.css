@@ -1,0 +1,14 @@
+.filter-sidebar {
+  background: var(--color-surface); border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border); padding: 24px;
+  position: sticky; top: 80px; height: fit-content;
+}
+.filter-title {
+  font-family: var(--font-display); font-size: 18px; font-weight: 700;
+  margin-bottom: 20px;
+}
+.filter-form { display: flex; flex-direction: column; gap: 16px; }
+.price-row { display: flex; align-items: center; gap: 8px; }
+.price-row .form-input { flex: 1; }
+.price-sep { color: var(--color-text-muted); font-weight: 600; flex-shrink: 0; }
+.filter-actions { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
